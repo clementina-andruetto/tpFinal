@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=IM+Fell+French+Canon+SC&family=Mouse+Memoirs&display=swap');
+
+
+:root {
+    --font-size: 2.2rem;
+}
+
+body {
+    background-color: #141428;
+    font-family: 'Mouse Memoirs', sans-serif;
+}
+
+main {
+    background-color: #f7e6a9;
+    width: 97%;
+    max-width: 95%;
+    margin: 0 auto 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #C88C3C;
+    background-image: linear-gradient(rgba(20, 20, 40, 0.5), rgba(20, 20, 40, 0.5)), url('img/foto.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline;
+    padding: 10px;
+    background-color: #f7e6a9;
+    border-bottom: 2px solid #FFC800;
+    border-right: 2px solid #FFC800;
+    border-radius: 8px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #141428;
+}
+
+#juegos button {
+    font-family: 'Mouse Memoirs', sans-serif;
+    font-size: 2.2rem;
+    padding: 10px 20px;
+    background-color: #f7e6a9;
+    color: #141428;
+    border: none;
+    border-bottom: 2px solid #FFC800;
+    border-right: 2px solid #FFC800;
+    border-radius: 8px;
+}
+
+
+.card {
+    background-color: #fff6d6;
+    border: 2px solid #C88C3C;
+    margin-bottom: 20px;
+}
+
+.boton-volver {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #f7e6a9;
+    color: #141428;
+    text-decoration: none;
+    border-bottom: 2px solid #FFC800;
+    border-right: 2px solid #FFC800;
+    border-radius: 8px;
+}
+
+.tag {
+    background-color: #f7e6a9;
+    color: #141428;
+    border: 2px solid #C88C3C;
+}
+
+#juegos {
+    text-align: center;
+}
